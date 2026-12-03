@@ -31,10 +31,15 @@ The repository does not currently include screenshots of the running website. To
 
 | Screenshot | Suggested filename | What it shows |
 |---|---|---|
-| Study workspace | `study-workspace.png` | Concept and context selectors, puzzle prompt, and code blocks |
-| Answer feedback | `answer-feedback.png` | Score, expected output, explanations, and distractor feedback |
-| Progress dashboard | `progress-dashboard.png` | Concept levels and saved problem history |
-| Sign-in screen | `account-screen.png` | Login and account creation |
+| Study workspace | <img width="1271" height="671" alt="image" src="https://github.com/user-attachments/assets/996c2bc9-76ea-4fc2-8af4-c0ed7a8a1fcb" />
+ | Concept and context selectors, puzzle prompt, and code blocks |
+| Answer feedback | <img width="760" height="516" alt="image" src="https://github.com/user-attachments/assets/5da15d3d-16c0-48de-a59b-8fd146e31315" /> <img width="900" height="386" alt="image" src="https://github.com/user-attachments/assets/ef3b5bdc-19ab-400e-9e77-9c8c91aaccd0" />
+
+ | Score, expected output, explanations, and distractor feedback |
+| Progress dashboard | <img width="1250" height="665" alt="image" src="https://github.com/user-attachments/assets/e808a304-1d7e-4b4b-880e-d5237a2c4938" />
+ | Concept levels and saved problem history |
+| Sign-in screen | <img width="1280" height="640" alt="image" src="https://github.com/user-attachments/assets/60e31d1e-48dd-485e-b9ac-a313dddabcf1" />
+ | Login and account creation |
 
 After adding the images, embed them in this section with Markdown, for example:
 
