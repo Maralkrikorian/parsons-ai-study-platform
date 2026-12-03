@@ -27,21 +27,60 @@ Instead of repeating a fixed set of exercises, learners choose programming conce
 
 ## Screenshots
 
-The repository does not currently include screenshots of the running website. To add a visual gallery, capture the pages below and save the images in `docs/screenshots/`:
+A look at the main pages and learning flow in the Parsons AI Study Platform.
 
-| Screenshot | Suggested filename | What it shows |
-|---|---|---|
-| Study workspace | <img width="1271" height="671" alt="image" src="https://github.com/user-attachments/assets/996c2bc9-76ea-4fc2-8af4-c0ed7a8a1fcb" />
- | Concept and context selectors, puzzle prompt, and code blocks |
-| Answer feedback | <img width="760" height="516" alt="image" src="https://github.com/user-attachments/assets/5da15d3d-16c0-48de-a59b-8fd146e31315" /> <img width="900" height="386" alt="image" src="https://github.com/user-attachments/assets/ef3b5bdc-19ab-400e-9e77-9c8c91aaccd0" />
+### Study Workspace
 
- | Score, expected output, explanations, and distractor feedback |
-| Progress dashboard | <img width="1250" height="665" alt="image" src="https://github.com/user-attachments/assets/e808a304-1d7e-4b4b-880e-d5237a2c4938" />
- | Concept levels and saved problem history |
-| Sign-in screen | <img width="1280" height="640" alt="image" src="https://github.com/user-attachments/assets/60e31d1e-48dd-485e-b9ac-a313dddabcf1" />
- | Login and account creation |
+Choose concepts and a context, then arrange the code blocks to solve a generated problem.
 
-After adding the images, embed them in this section with Markdown, for example:
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/996c2bc9-76ea-4fc2-8af4-c0ed7a8a1fcb"
+    alt="Parsons study workspace with concept and context selectors"
+    width="90%"
+  />
+</p>
+
+### Answer Feedback
+
+Review feedback, expected output, and explanations after working through a problem.
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/5da15d3d-16c0-48de-a59b-8fd146e31315"
+    alt="Parsons answer feedback screenshot"
+    width="49%"
+  />
+  <img
+    src="https://github.com/user-attachments/assets/ef3b5bdc-19ab-400e-9e77-9c8c91aaccd0"
+    alt="Parsons answer explanation screenshot"
+    width="49%"
+  />
+</p>
+
+### Progress Dashboard
+
+Review concept levels and previously completed problems.
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/e808a304-1d7e-4b4b-880e-d5237a2c4938"
+    alt="Learner progress dashboard"
+    width="90%"
+  />
+</p>
+
+### Sign In and Account Creation
+
+Sign in or create an account to save learning progress.
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/60e31d1e-48dd-485e-b9ac-a313dddabcf1"
+    alt="Sign-in and account creation screen"
+    width="90%"
+  />
+</p>
 
 
 ## System Features
