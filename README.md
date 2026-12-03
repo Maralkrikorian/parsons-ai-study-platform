@@ -12,7 +12,6 @@
 
 A full-stack learning app where students practice programming by arranging and indenting code blocks. Choose concepts and contexts, solve personalized Python puzzles, and track your progress over time.
 
-**Hosted Link:** Run locally by following the setup instructions below.
 
 ## Project Overview
 
