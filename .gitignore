@@ -1,0 +1,18 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Local SQLite data and logs
+.data/
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Installed dependencies and OS/editor files
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
