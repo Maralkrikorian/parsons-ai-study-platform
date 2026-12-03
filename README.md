@@ -1,21 +1,45 @@
 <div align="center">
   <h1>PARSONS AI STUDY PLATFORM</h1>
-  <p><strong>Personalized programming practice with AI-generated Parsons puzzles</strong></p>
+  <p><strong>Personalized Python practice with AI-generated Parsons puzzles</strong></p>
   <p>
     <img src="https://img.shields.io/badge/JavaScript-ES_Modules-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
     <img src="https://img.shields.io/badge/Node.js-22%2B-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-    <img src="https://img.shields.io/badge/Express-Server-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express">
+    <img src="https://img.shields.io/badge/Express-Backend-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express">
     <img src="https://img.shields.io/badge/Google_Gemini-AI_Generation-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini">
     <img src="https://img.shields.io/badge/SQLite-Progress_Storage-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
   </p>
 </div>
 
-A full-stack learning app where students practice programming by arranging and indenting code blocks. Choose concepts and contexts, solve personalized Python puzzles, and track your progress over time.
+## Overview
 
+The Parsons AI Study Platform is a full-stack programming practice website. It combines two-dimensional Parsons puzzles with AI-generated Python exercises: learners arrange code blocks, set their indentation, remove distractors, and run the resulting program.
 
-## Project Overview
+Instead of repeating a fixed set of exercises, learners choose programming concepts and a scenario context. The app asks Google Gemini to generate a new problem and uses saved progress to personalize later challenges. Accounts, puzzle history, and concept progress are stored in a local SQLite database.
 
-The Parsons AI Study Platform combines the two-dimensional Parsons puzzle format with AI-generated practice. Each puzzle asks learners to put code fragments in the correct order and indentation. Google Gemini generates new problem scenarios, while the app records practice history and adjusts challenge levels based on learner progress.
+## Website Walkthrough
+
+1. **Choose what to practice.** Sign in, select one or more programming concepts, and choose a context for the puzzle.
+2. **Get a personalized problem.** The server builds a prompt from the selected concepts, context, and saved learner progress, then requests an original problem from Gemini.
+3. **Build the program.** Arrange and indent the code blocks in the workspace. Move distractor blocks out of the solution.
+4. **Check your reasoning.** Submit the arrangement for feedback, request up to three progressive hints, or run the solution to inspect its output.
+5. **Review and improve.** After a correct answer, review explanations for the code lines and distractors. Completion is saved to your account and updates progress for the selected concepts.
+6. **Return to your progress page.** Review concept levels and revisit your past problems.
+
+## Screenshots
+
+The repository does not currently include screenshots of the running website. To add a visual gallery, capture the pages below and save the images in `docs/screenshots/`:
+
+| Screenshot | Suggested filename | What it shows |
+|---|---|---|
+| Study workspace | `study-workspace.png` | Concept and context selectors, puzzle prompt, and code blocks |
+| Answer feedback | `answer-feedback.png` | Score, expected output, explanations, and distractor feedback |
+| Progress dashboard | `progress-dashboard.png` | Concept levels and saved problem history |
+| Sign-in screen | `account-screen.png` | Login and account creation |
+
+After adding the images, embed them in this section with Markdown, for example:
+
+```markdown
+![Parsons study workspace](docs/screenshots/study-workspace.png)
 
 ## System Features
 
