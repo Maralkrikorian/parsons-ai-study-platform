@@ -38,8 +38,6 @@ The repository does not currently include screenshots of the running website. To
 
 After adding the images, embed them in this section with Markdown, for example:
 
-```markdown
-![Parsons study workspace](docs/screenshots/study-workspace.png)
 
 ## System Features
 
@@ -57,16 +55,27 @@ After adding the images, embed them in this section with Markdown, for example:
 - Use hints when you get stuck.
 - Submit an answer and review feedback and explanations.
 
-### 3) Accounts and Progress Tracking
+### 3) Hints, Execution, and Explanations
 
-- Create an account and sign in to save your work.
-- Review past problems and learning history.
-- Track progress by programming concept.
-- Build toward more challenging practice as you improve.
+- Use up to three progressively helpful hints.
+- Run the correct solution and compare its output with the learner's program.
+- Review explanations for solution lines, programming concepts, and distractor blocks.
+- Track attempts, hint use, and elapsed time for each problem.
+  
+### 4) Accounts and Progress Tracking
 
-### 4) Parsons Examples
+- Create an account, sign in, and continue practicing under a saved profile.
+- Track progress separately by programming concept.
+- Increase a concept's level after correctly completing a problem.
+- Review previously completed questions and solutions from the progress page.
+- Keep account and learning records in SQLite on the server running the app.
+
+### 5) Parsons Examples
 
 The repository also includes standalone examples for Python, Java, pseudocode, and other Parsons interface behaviors. These examples are in the `examples/` directory.
+
+### 6) How It Works
+<img width="581" height="149" alt="image" src="https://github.com/user-attachments/assets/ea664b71-5df3-4e6d-b1a9-580c57ec36b1" />
 
 ## Technologies
 
